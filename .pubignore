@@ -1,0 +1,48 @@
+# Exclude build artifacts and IDE folders
+build/
+.dart_tool/
+.packages
+pubspec.lock
+.idea/
+.vscode/
+
+# Exclude example build outputs
+example/build/
+example/.dart_tool/
+example/pubspec.lock
+
+# Exclude native platform build folders
+android/
+ios/
+macos/
+windows/
+linux/
+
+# Exclude heavy or temporary assets
+assets/raw/
+assets/temp/
+assets/debug/
+
+# Exclude screenshots, large images, docs
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mov
+*.zip
+
+
+# Misc
+.DS_Store
+
+
+example/build/
+example/.dart_tool/
+example/ios/Pods/
+example/macos/
+example/linux/
+example/windows/
+example/web/
+example/android/.gradle/
+example/android/app/build/
