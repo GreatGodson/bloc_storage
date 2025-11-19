@@ -16,9 +16,7 @@ class ExampleApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      home: HomePage(),
-    );
+    return MaterialApp(home: HomePage());
   }
 }
 
@@ -26,7 +24,6 @@ class HomePage extends StatelessWidget {
   const HomePage({super.key});
   @override
   Widget build(BuildContext context) {
-
     return BlocProvider<CounterCubit>(
       create: (_) => CounterCubit(),
       child: BlocBuilder<CounterCubit, int>(
@@ -34,7 +31,10 @@ class HomePage extends StatelessWidget {
           return Scaffold(
             appBar: AppBar(title: const Text("Home Page")),
             body: Center(
-              child: Text("Count: $count", style: const TextStyle(fontSize: 32)),
+              child: Text(
+                "Count: $count",
+                style: const TextStyle(fontSize: 32),
+              ),
             ),
             floatingActionButton: FloatingActionButton(
               onPressed: () {
@@ -51,17 +51,15 @@ class HomePage extends StatelessWidget {
                   /// Store the cubit instance before navigating
                   BlocStorage.store<CounterCubit>(counterCubit);
 
-                  Navigator.of(context).push(
-                    MaterialPageRoute(
-                      builder: (_) => SecondPage(),
-                    ),
-                  );
+                  Navigator.of(
+                    context,
+                  ).push(MaterialPageRoute(builder: (_) => SecondPage()));
                 },
                 child: const Text("Go to Second Page"),
               ),
             ],
           );
-        }
+        },
       ),
     );
   }
@@ -75,9 +73,8 @@ class SecondPage extends StatefulWidget {
 }
 
 class _SecondPageState extends State<SecondPage> {
-   /// retrieve the stored cubit instance
+  /// retrieve the stored cubit instance
   final counterCubit = BlocStorage.retrieve<CounterCubit>();
-
 
   @override
   void dispose() {
@@ -91,15 +88,17 @@ class _SecondPageState extends State<SecondPage> {
 
   @override
   Widget build(BuildContext context) {
-
     return BlocProvider.value(
       value: counterCubit,
       child: Scaffold(
-        appBar: AppBar(title: const Text("Second Page"), ),
+        appBar: AppBar(title: const Text("Second Page")),
         body: Center(
           child: BlocBuilder<CounterCubit, int>(
             builder: (context, count) {
-              return Text("Second Page Count: $count", style: const TextStyle(fontSize: 32));
+              return Text(
+                "Second Page Count: $count",
+                style: const TextStyle(fontSize: 32),
+              );
             },
           ),
         ),

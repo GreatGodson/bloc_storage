@@ -14,3 +14,10 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 - Example Flutter app for integration testing
 - Full documentation (README, LICENSE, CHANGELOG)
 
+
+## [1.0.1] - 2025-11-19
+
+### 🖼 Fixed
+
+- Fix flutter_bloc dependency version constraint
+
