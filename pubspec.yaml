@@ -1,7 +1,7 @@
 name: bloc_storage
 description: A package for storing and retrieving BLoC instances globally.
 
-version: 1.0.1
+version: 1.0.2
 
 homepage: https://github.com/GreatGodson/bloc_storage
 repository: https://github.com/GreatGodson/bloc_storage
@@ -16,7 +16,8 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
-  bloc: '>=8.0.0 <10.0.0'
+  flutter_bloc: '>=9.0.0 <11.0.0'
+
 
 dev_dependencies:
   flutter_test:
