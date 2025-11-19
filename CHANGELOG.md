@@ -26,3 +26,10 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 ### 🖼 Fixed
 
 - Fix flutter_bloc dependency version constraint
+
+
+## [1.0.3] - 2025-11-19
+
+### 🖼 Fixed
+
+- Allow support for older dart versions

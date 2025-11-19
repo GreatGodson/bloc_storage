@@ -1,7 +1,7 @@
 name: bloc_storage
 description: A package for storing and retrieving BLoC instances globally.
 
-version: 1.0.2
+version: 1.0.3
 
 homepage: https://github.com/GreatGodson/bloc_storage
 repository: https://github.com/GreatGodson/bloc_storage
@@ -10,7 +10,7 @@ issue_tracker: https://github.com/GreatGodson/bloc_storage/issues
 license: MIT
 
 environment:
-  sdk: ^3.9.2
+  sdk: ">=3.8.0 <4.0.0"
 
 dependencies:
   flutter:
